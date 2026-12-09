@@ -6,6 +6,7 @@ A collection of LeetCode questions
 ## Math
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/aadit-vachher/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aadit-vachher/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aadit-vachher/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/aadit-vachher/leetcode/tree/master/0836-rectangle-overlap) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions
 ## Breadth-First Search
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/aadit-vachher/leetcode/tree/master/0365-water-and-jug-problem) |
 | [1096-brace-expansion-ii](https://github.com/aadit-vachher/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/aadit-vachher/leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/aadit-vachher/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions
 ## Depth-First Search
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/aadit-vachher/leetcode/tree/master/0365-water-and-jug-problem) |
 | [1254-number-of-closed-islands](https://github.com/aadit-vachher/leetcode/tree/master/1254-number-of-closed-islands) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aadit-vachher/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aadit-vachher/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -303,4 +306,20 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/aadit-vachher/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/aadit-vachher/leetcode/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/aadit-vachher/leetcode/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/aadit-vachher/leetcode/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/aadit-vachher/leetcode/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
